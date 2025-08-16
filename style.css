@@ -1,0 +1,82 @@
+body {
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    font-family: sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    background-color: rgb(4, 129, 129); /* Replace if needed */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    animation: BgAnimation 10s linear infinite;
+}
+
+@keyframes BgAnimation {
+    0% { background-image: url(https://tse4.mm.bing.net/th/id/OIP.DF0E1TNy-MfsMGb1TUxQvAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);}
+    30% { background-image: url(https://tse1.mm.bing.net/th/id/OIP.lLAoyMg-tBBFCRTWoxn5cgHaD-?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);}
+    60% { background-image: url(https://tse1.mm.bing.net/th/id/OIP.KqA06MdfTPcOqZe-M7V85gHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);}
+    100% { background-image: url(https://i.pinimg.com/originals/de/54/51/de5451d7a5be01c75ccff84e7198abc4.jpg);}
+
+}
+
+.form-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #2b06af;
+}
+
+.regform { 
+    color: #B2B0E8;
+    margin-right: 10px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #B2B0E8;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px; 
+    margin-top: 5px;
+    border: 2px solid #2b06af;
+    border-radius: 10px;
+    background: transparent;
+    color:  rgb(255, 255, 255);
+}
+
+input::placeholder {
+    color: rgb(255, 255, 255);
+}
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    margin-left: 8px;
+    background: transparent;
+    color: white;
+    border: 1px solid #2b06af;  
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    
+    
+}
+
+button:hover {
+    background: transparent;
+    transition: 0.2s ease;
+}
